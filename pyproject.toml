@@ -1,0 +1,10 @@
+[project]
+name = "mywealth-notifications"
+version = "0.1.0"
+description = "Breeze notification polling utilities"
+requires-python = ">=3.11"
+dependencies = [
+    "breeze-connect",
+    "python-dotenv",
+]
+
